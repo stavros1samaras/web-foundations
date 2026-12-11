@@ -35,6 +35,8 @@
   - Error Handling
     - [x] Runtime
     - [x] UI
+  - [x] GraphQL
+  - [ ] PWA
 - CI/CD
   - [ ] Dependencies
   - [x] Pipelines
